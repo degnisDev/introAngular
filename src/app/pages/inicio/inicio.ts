@@ -4,12 +4,13 @@ import { FormsModule } from '@angular/forms';
 import { MoviesService, Movie } from '../../services/movies.service';
 import { MovieCard } from '../../components/movie-card/movie-card';
 import { MovieDetail } from '../../components/movie-detail/movie-detail';
+import { Hero } from '../../components/hero/hero';
 import { ActivatedRoute } from '@angular/router';
 
 @Component({
   selector: 'app-inicio',
   standalone: true,
-  imports: [CommonModule, FormsModule, MovieCard, MovieDetail],
+  imports: [CommonModule, FormsModule, MovieCard, MovieDetail, Hero],
   templateUrl: './inicio.html',
   styleUrl: './inicio.scss',
 })

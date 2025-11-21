@@ -13,11 +13,11 @@
           <div class="mt-3">
             <h6>Tu calificación:</h6>
             <div class="star-rating">
-              <i class="fas fa-star" [class.active]="movie.userRating >= 1" (click)="rate(1)"></i>
-              <i class="fas fa-star" [class.active]="movie.userRating >= 2" (click)="rate(2)"></i>
-              <i class="fas fa-star" [class.active]="movie.userRating >= 3" (click)="rate(3)"></i>
-              <i class="fas fa-star" [class.active]="movie.userRating >= 4" (click)="rate(4)"></i>
-              <i class="fas fa-star" [class.active]="movie.userRating >= 5" (click)="rate(5)"></i>
+              <i class="fas fa-star" [class.active]="(movie.userRating ?? 0) >= 1" (click)="rate(1)"></i>
+              <i class="fas fa-star" [class.active]="(movie.userRating ?? 0) >= 2" (click)="rate(2)"></i>
+              <i class="fas fa-star" [class.active]="(movie.userRating ?? 0) >= 3" (click)="rate(3)"></i>
+              <i class="fas fa-star" [class.active]="(movie.userRating ?? 0) >= 4" (click)="rate(4)"></i>
+              <i class="fas fa-star" [class.active]="(movie.userRating ?? 0) >= 5" (click)="rate(5)"></i>
             </div>
           </div>
         </div>
